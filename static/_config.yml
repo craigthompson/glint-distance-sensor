@@ -1,2 +1,5 @@
 title: Glint Distance Sensor
 description: A Wi-Fi distance sensor for Home Assistant, powered by ESPHome
+kramdown:
+  # Tables of contents ({:toc}) list the page's sections only, not subsections.
+  toc_levels: "2"
