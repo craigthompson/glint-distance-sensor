@@ -18,6 +18,9 @@ Glint Distance Sensor measures the distance to whatever it's pointed at, up to 2
   <div><strong>2&nbsp;min</strong><span>setup, no app</span></div>
 </div>
 
+* Table of contents
+{:toc}
+
 ## Highlights
 
 - **Laser precision.** A Class 1 eye-safe 940 nm laser times light's round trip to the target. The distance it reports doesn't depend on the target's colour, and unlike ultrasonic sensors it isn't thrown off by temperature or humidity or confused by echoes in narrow tanks.
