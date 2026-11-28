@@ -31,7 +31,3 @@ After installing, the installer offers to connect the sensor to your Wi-Fi. You 
 
 After installing, follow the **[Quick start]({{ site.baseurl }}/)** to connect the sensor to Wi-Fi, add it to Home Assistant and mount it. It also explains the status light, updates and factory reset.
 
-## Make it your own
-
-Use the ESPHome dashboard? Discovered sensors show **Take Control**, which adds an editable configuration to your dashboard. After that, you build and update the firmware yourself, and it no longer receives updates from this project.
-

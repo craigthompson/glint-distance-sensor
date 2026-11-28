@@ -27,7 +27,7 @@ Glint Distance Sensor measures the distance to whatever it's pointed at, up to 2
 - **Easy setup.** Connect it to Wi-Fi from your phone through its setup hotspot, from Home Assistant over Bluetooth, or over USB from a browser.
 - **Looks after itself.** Firmware updates appear in Home Assistant. If the distance sensor ever stops responding, the device resets it and recovers by itself, and tells you if it can't.
 - **Bonus Bluetooth proxy.** Optionally extends Home Assistant's Bluetooth range for sensors, locks and presence tracking.
-- **Open source.** Built on [ESPHome](https://esphome.io/), with the full firmware [on GitHub](https://github.com/craigthompson/glint-distance-sensor). Take control in ESPHome and customise it any time.
+- **Open source.** Built on [ESPHome](https://esphome.io/), with the full firmware [on GitHub](https://github.com/craigthompson/glint-distance-sensor).
 
 ## Measurement
 
@@ -101,7 +101,6 @@ The [project README](https://github.com/craigthompson/glint-distance-sensor#home
 |---|---|
 | Firmware | [ESPHome](https://esphome.io/), open source (GPL-3.0) |
 | Updates | Published on GitHub and offered in Home Assistant; checked every 6 hours or on demand |
-| Customising | **Take Control** in the ESPHome Device Builder imports the firmware's configuration, so you can change anything and build your own |
 | Reinstalling | [Install firmware]({{ site.baseurl }}/firmware/) over USB from Chrome or Edge, no software to install |
 | Privacy | No cloud, no account, no telemetry. The device only contacts GitHub to check for firmware updates. |
 {: .spec}
