@@ -13,7 +13,7 @@ Glint Distance Sensor measures the distance to whatever it's pointed at, up to 2
   <div><strong>2&nbsp;m <small>6.6&nbsp;ft</small></strong><span>maximum range</span></div>
   <div><strong>1&nbsp;mm <small>0.04&nbsp;in</small></strong><span>resolution</span></div>
   <div><strong>±3&nbsp;mm <small>±⅛ in</small></strong><span>repeatability at 1.65&nbsp;m (5.4&nbsp;ft)</span></div>
-  <div><strong>1&nbsp;s</strong><span>fastest update interval</span></div>
+  <div><strong>0.5&nbsp;s</strong><span>fastest update interval</span></div>
   <div><strong>100%</strong><span>local, no cloud</span></div>
   <div><strong>2&nbsp;min</strong><span>setup, no app</span></div>
 </div>
@@ -41,8 +41,8 @@ Glint Distance Sensor measures the distance to whatever it's pointed at, up to 2
 | Accuracy | Typically within 3% of the true distance (sensor datasheet) |
 | Field of view | 25° cone: a spot about 22&nbsp;cm (9&nbsp;in) wide at 50&nbsp;cm (20&nbsp;in), 44&nbsp;cm (17&nbsp;in) at 1&nbsp;m (3.3&nbsp;ft), and 89&nbsp;cm (35&nbsp;in) at 2&nbsp;m (6.6&nbsp;ft) |
 | Samples per measurement | 1–10, adjustable (default 5). Only valid samples are averaged, with up to twice as many attempts near the edge of range. |
-| Measurement time | About 35&nbsp;ms per sample; 10 samples in about 0.6&nbsp;s |
-| Update interval | 1&nbsp;s to 24&nbsp;h, adjustable (default 30&nbsp;min), plus on demand with **Measure Now** |
+| Measurement time | About 35&nbsp;ms per sample: about 0.2&nbsp;s at the default 5 samples and 0.4&nbsp;s at 10 |
+| Update interval | 0.5&nbsp;s to 24&nbsp;h in 0.1&nbsp;s steps, adjustable (default 30&nbsp;min), plus on demand with **Measure Now** |
 | Light source | 940 nm infrared laser (VCSEL), invisible, Class 1 eye-safe (IEC 60825-1:2014) |
 {: .spec}
 
