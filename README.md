@@ -80,8 +80,6 @@ Also published after every measurement.
 | Check for Firmware Update | Button | Enabled | Checks for a new release right away. *Factory firmware only.* |
 | Bluetooth Proxy | Switch | Enabled | Off by default. When on, the sensor also works as an ESPHome Bluetooth proxy (see below). Remembered across restarts. *Factory firmware only.* |
 
-Devices taken over in the ESPHome dashboard (**Take Control**) build their own firmware, so they don't have the *factory firmware only* entities.
-
 ## Hardware
 
 | VL53L0X | ESP32-C3 Super Mini |
