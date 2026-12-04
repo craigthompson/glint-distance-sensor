@@ -20,4 +20,4 @@ jobs:
     # sequence number) and runs release-drafter with it. Reads this repo's
     # .github/release-drafter.yml for the changelog categories, then empties
     # the draft's assets so the Build workflow can attach a fresh set.
-    uses: esphome/workflows/.github/workflows/draft-calver-release.yml@cc3e76de337dc59bc1cba8da58d963cd23b873f1  # 2026.9.0
+    uses: esphome/workflows/.github/workflows/draft-calver-release.yml@6e7c96fd2dbf04dda9061c35bfdd9754adc57bbb  # 2026.11.2
